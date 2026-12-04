@@ -43,12 +43,12 @@ to pass 100,000 visits within the 30 days after the snapshot.
 ## Measured on the public examples
 
 Against the kit's own checker, on the 13 public examples (bar 0.4 on the
-practice snapshots, 1.0 on the brief's example): **12 of 13 pass** —
-scores 1.00 on the brief's example and on all three no-breakout weeks,
-0.45–0.94 on the quiet, normal and viral weeks, one quiet week at 0.34.
-Leave-one-snapshot-out cross-validation of the same pipeline (each
-practice week predicted from the other eleven) averages 0.62 of the
-maximum score per week.
+practice snapshots, 1.0 on the brief's example): **12 of 13 pass**.
+Per example: the brief's example 1.00; quiet weeks 0.47 / 0.34 / 0.47;
+normal weeks 0.45 / 0.62 / 0.61; viral weeks 0.73 / 0.94 / 0.68; the
+three no-breakout weeks 1.00 each (empty lists). Leave-one-snapshot-out
+cross-validation of the same pipeline (each practice week predicted
+from the other eleven) averages 0.62 of the maximum score per week.
 
 ## Running it
 

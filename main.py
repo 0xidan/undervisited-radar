@@ -67,7 +67,10 @@ def features(game):
     half = n // 2
     slope_late = lin_slope(range(n - half), log_series[half:]) if n - half > 1 else slope
     last3 = sum(daily[-3:]) / 3.0
-    need = 100000 - visits
+    # Clamp at 1: features() is only ever called on eligible games, but a
+    # record at or past 100,000 visits would otherwise take log of a
+    # negative gap below.
+    need = max(100000 - visits, 1)
     return [
         math.log1p(last3),                                        # level
         slope,                                                    # growth, whole window
